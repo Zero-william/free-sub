@@ -4,31 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇧🇬 BG 01 - xiaohe
+- name: 🇳🇿 NZ 01 - xiaohe
   type: vless
-  server: 213.183.53.49
-  port: 8465
-  uuid: 9708a7c5-cf08-454c-bde8-c2100d854b56
+  server: 202.37.33.80
+  port: 443
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: packs.plumstatic.com
+  servername: freeceshi6.frii.site
   network: ws
   ws-opts:
-    path: /ws
+    path: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
     headers:
-      Host: 213.183.53.49
+      Host: freeceshi6.frii.site
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇧🇬 BG 01 - xiaohe
+  - 🇳🇿 NZ 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇧🇬 BG 01 - xiaohe
+  - 🇳🇿 NZ 01 - xiaohe
 rules:
 - MATCH,PROXIES
