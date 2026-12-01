@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇨🇿 CZ 01 - xiaohe
   type: vless
-  server: 153.76.190.31
+  server: leviko-nl0341.shopingggg.ir
   port: 2083
   uuid: 351a6c8f-82cd-4f0e-a91b-d94a03878d3e
   udp: true
@@ -17,7 +17,7 @@ proxies:
   ws-opts:
     path: /vless-ws
     headers:
-      Host: 153.76.190.31
+      Host: leviko-nl0341.shopingggg.ir
 proxy-groups:
 - name: PROXIES
   type: select

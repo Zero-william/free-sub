@@ -6,10 +6,10 @@ log-level: info
 proxies:
 - name: 🇪🇬 EG 01 - xiaohe
   type: ss
-  server: 38.54.59.78
-  port: 16676
-  cipher: aes-128-gcm
-  password: v83vO30WdrVRbuvuF2AzSreF5T2FPq9n
+  server: 38.54.59.102
+  port: 443
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
   udp: true
 proxy-groups:
 - name: PROXIES

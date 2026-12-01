@@ -16,33 +16,19 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇦🇹 AT 02 - xiaohe
-  type: vless
-  server: 104.21.44.113
-  port: 443
-  uuid: 963A4918-A630-29DA-A873-093CDF8AD784
+  type: ss
+  server: 152.53.1.57
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ancient-haze-d203.vpnetwork3567.workers.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: ancient-haze-d203.vpnetwork3567.workers.dev
 - name: 🇦🇹 AT 03 - xiaohe
-  type: vless
-  server: 152.53.173.152
-  port: 443
-  uuid: 179b1898-1662-4085-907c-8717de536f2b
+  type: ss
+  server: 82.110.60.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xray-vless-179b-farham4377.xhostd.app
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: xray-vless-179b-farham4377.xhostd.app
 - name: 🇦🇹 AT 04 - xiaohe
   type: vmess
   server: 154.47.19.225
@@ -55,13 +41,6 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇦🇹 AT 05 - xiaohe
-  type: ss
-  server: 152.53.1.57
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  udp: true
-- name: 🇦🇹 AT 06 - xiaohe
   type: vmess
   server: 154.47.19.225
   port: 1270
@@ -72,13 +51,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇦🇹 AT 07 - xiaohe
+- name: 🇦🇹 AT 06 - xiaohe
   type: ss
-  server: 82.110.60.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  server: 152.53.1.57
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
   udp: true
+- name: 🇦🇹 AT 07 - xiaohe
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇦🇹 AT 08 - xiaohe
   type: vmess
   server: 154.47.19.225
@@ -89,7 +79,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇦🇹 AT 09 - xiaohe
   type: vmess
   server: 154.47.19.225
@@ -102,33 +92,11 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇦🇹 AT 10 - xiaohe
-  type: vmess
-  server: 154.47.19.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇹 AT 11 - xiaohe
-  type: vmess
-  server: 154.47.19.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇦🇹 AT 12 - xiaohe
   type: ss
-  server: 152.53.1.57
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  server: 82.110.60.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 proxy-groups:
 - name: PROXIES
@@ -145,8 +113,6 @@ proxy-groups:
   - 🇦🇹 AT 08 - xiaohe
   - 🇦🇹 AT 09 - xiaohe
   - 🇦🇹 AT 10 - xiaohe
-  - 🇦🇹 AT 11 - xiaohe
-  - 🇦🇹 AT 12 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -162,7 +128,5 @@ proxy-groups:
   - 🇦🇹 AT 08 - xiaohe
   - 🇦🇹 AT 09 - xiaohe
   - 🇦🇹 AT 10 - xiaohe
-  - 🇦🇹 AT 11 - xiaohe
-  - 🇦🇹 AT 12 - xiaohe
 rules:
 - MATCH,PROXIES
