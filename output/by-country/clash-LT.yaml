@@ -6,29 +6,45 @@ log-level: info
 proxies:
 - name: 🇱🇹 LT 01 - xiaohe
   type: vless
-  server: 89.116.161.228
-  port: 2087
-  uuid: 71748931-046a-4b26-a61f-81f87950fda5
+  server: 5.1.40.51
+  port: 2083
+  uuid: defca4fe-8922-40e6-8544-046b44ad2b4c
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: vpn.parsvisit.org
+  servername: onecloudstream.com
   network: ws
   ws-opts:
-    path: /
+    path: /vless-ws
     headers:
-      Host: vpn.parsvisit.org
+      Host: 5.1.40.51
+- name: 🇱🇹 LT 02 - xiaohe
+  type: vless
+  server: 5.1.40.51
+  port: 2083
+  uuid: defca4fe-8922-40e6-8544-046b44ad2b4c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: onecloudstream.com
+  network: ws
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: 5.1.40.51
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇱🇹 LT 01 - xiaohe
+  - 🇱🇹 LT 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇱🇹 LT 01 - xiaohe
+  - 🇱🇹 LT 02 - xiaohe
 rules:
 - MATCH,PROXIES
