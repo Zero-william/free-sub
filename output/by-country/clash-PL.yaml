@@ -6,16 +6,13 @@ log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - xiaohe
   type: vless
-  server: 196.196.148.247
+  server: 144.31.171.12
   port: 443
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
-  servername: 6bab49t.pl4.h1clayd.click
-  client-fingerprint: firefox
+  servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 02 - xiaohe
   type: vless
   server: 144.31.171.12
