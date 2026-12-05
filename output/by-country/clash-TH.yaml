@@ -21,6 +21,19 @@ proxies:
   type: vless
   server: aisplay.ais.co.th
   port: 80
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /zaya
+    headers:
+      Host: d18hybc8il36ui.cloudfront.net
+- name: 🇹🇭 TH 03 - xiaohe
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
   uuid: 75af387f-99c5-47a8-9f1b-1eb9703a5707
   udp: true
   tls: false
@@ -30,21 +43,20 @@ proxies:
     path: /pro
     headers:
       Host: d3ovxdam53bl8f.cloudfront.net
-- name: 🇹🇭 TH 03 - xiaohe
+- name: 🇹🇭 TH 04 - xiaohe
   type: vless
-  server: 188.114.97.1
-  port: 443
-  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: orc.a56.me
   network: ws
   ws-opts:
-    path: /cdnws
+    path: /zaya
     headers:
-      Host: orc.a56.me
-- name: 🇹🇭 TH 04 - xiaohe
+      Host: d18hybc8il36ui.cloudfront.net
+- name: 🇹🇭 TH 05 - xiaohe
   type: vless
   server: aisplay.ais.co.th
   port: 80
@@ -66,6 +78,7 @@ proxy-groups:
   - 🇹🇭 TH 02 - xiaohe
   - 🇹🇭 TH 03 - xiaohe
   - 🇹🇭 TH 04 - xiaohe
+  - 🇹🇭 TH 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -75,5 +88,6 @@ proxy-groups:
   - 🇹🇭 TH 02 - xiaohe
   - 🇹🇭 TH 03 - xiaohe
   - 🇹🇭 TH 04 - xiaohe
+  - 🇹🇭 TH 05 - xiaohe
 rules:
 - MATCH,PROXIES
