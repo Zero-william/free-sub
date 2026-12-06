@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇼 中国台湾 (Taiwan) 01 - xiaohe"
+        "🇰🇿 KZ 01 - xiaohe",
+        "🇰🇿 KZ 02 - xiaohe",
+        "🇰🇿 KZ 03 - xiaohe",
+        "🇰🇿 KZ 04 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇼 中国台湾 (Taiwan) 01 - xiaohe"
+        "🇰🇿 KZ 01 - xiaohe",
+        "🇰🇿 KZ 02 - xiaohe",
+        "🇰🇿 KZ 03 - xiaohe",
+        "🇰🇿 KZ 04 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
