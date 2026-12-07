@@ -4,31 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇩 ID 01 - xiaohe
+- name: 🇨🇦 加拿大 (Canada) 01 (家宽) - xiaohe
   type: vless
-  server: kozel.cc.cd
+  server: 184.107.141.234
   port: 443
-  uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
+  uuid: bf4d05cd-d7b3-44c5-96d2-7588d771f6ec
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: kozel.cc.cd
+  servername: wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev
   network: ws
   ws-opts:
-    path: /118.151.222.66=17317fp=chromefp=chrome
+    path: /vless
     headers:
-      Host: kozel.cc.cd
+      Host: wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇩 ID 01 - xiaohe
+  - 🇨🇦 加拿大 (Canada) 01 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇩 ID 01 - xiaohe
+  - 🇨🇦 加拿大 (Canada) 01 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES

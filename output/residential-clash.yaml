@@ -13,17 +13,33 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: germanyhetz.onlineblog.ir
+- name: 🇨🇦 加拿大 (Canada) 02 (家宽) - xiaohe
+  type: vless
+  server: 184.107.141.234
+  port: 443
+  uuid: bf4d05cd-d7b3-44c5-96d2-7588d771f6ec
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  - 🇨🇦 加拿大 (Canada) 02 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  - 🇨🇦 加拿大 (Canada) 02 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
