@@ -4,31 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇦 加拿大 (Canada) 01 (家宽) - xiaohe
+- name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   type: vless
-  server: 184.107.141.234
+  server: 5.23.53.44
   port: 443
-  uuid: bf4d05cd-d7b3-44c5-96d2-7588d771f6ec
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev
+  servername: baza221.wba-pn.ru
   network: ws
   ws-opts:
-    path: /vless
+    path: /
     headers:
-      Host: wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev
+      Host: 5.23.53.44
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇦 加拿大 (Canada) 01 (家宽) - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇦 加拿大 (Canada) 01 (家宽) - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
 rules:
 - MATCH,PROXIES
