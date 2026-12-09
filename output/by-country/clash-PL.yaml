@@ -23,14 +23,12 @@ proxies:
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 03 - xiaohe
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  type: ss
+  server: 51.83.225.123
+  port: 1080
+  cipher: aes-256-gcm
+  password: tQEAA77-kx0ciqh-3lu_pIlD
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 04 - xiaohe
   type: vless
   server: 144.31.171.20
@@ -41,12 +39,23 @@ proxies:
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 05 - xiaohe
-  type: ss
-  server: 51.83.225.123
-  port: 1080
-  cipher: aes-256-gcm
-  password: tQEAA77-kx0ciqh-3lu_pIlD
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 06 - xiaohe
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
 proxy-groups:
 - name: PROXIES
   type: select
@@ -57,6 +66,7 @@ proxy-groups:
   - 🇵🇱 PL 03 - xiaohe
   - 🇵🇱 PL 04 - xiaohe
   - 🇵🇱 PL 05 - xiaohe
+  - 🇵🇱 PL 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -67,5 +77,6 @@ proxy-groups:
   - 🇵🇱 PL 03 - xiaohe
   - 🇵🇱 PL 04 - xiaohe
   - 🇵🇱 PL 05 - xiaohe
+  - 🇵🇱 PL 06 - xiaohe
 rules:
 - MATCH,PROXIES
