@@ -4,24 +4,26 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇪 IE 01 - xiaohe
-  type: ss
-  server: 40.112.65.152
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: xkGgYccTJ8ngwNAg
+- name: 🇫🇮 FI 01 - xiaohe
+  type: vless
+  server: ser4.plasmoon.ir
+  port: 2070
+  uuid: 3bbc8a66-da16-4118-8280-091a9477e7bc
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: tun2.plasmoon.ir
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇪 IE 01 - xiaohe
+  - 🇫🇮 FI 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇪 IE 01 - xiaohe
+  - 🇫🇮 FI 01 - xiaohe
 rules:
 - MATCH,PROXIES
