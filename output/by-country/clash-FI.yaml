@@ -6,24 +6,45 @@ log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - xiaohe
   type: vless
-  server: ser4.plasmoon.ir
-  port: 2070
-  uuid: 3bbc8a66-da16-4118-8280-091a9477e7bc
+  server: 151.245.139.15
+  port: 2053
+  uuid: b5bf9485-f066-448d-afb6-ad4a003573cd
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: tun2.plasmoon.ir
+  servername: d-fi3.mixerobxod.site
+  network: ws
+  ws-opts:
+    path: /e836aaccf195
+    headers:
+      Host: d-fi3.mixerobxod.site
+- name: 🇫🇮 FI 02 - xiaohe
+  type: vless
+  server: 151.245.139.15
+  port: 2053
+  uuid: b5bf9485-f066-448d-afb6-ad4a003573cd
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: d-fi3.mixerobxod.site
+  network: ws
+  ws-opts:
+    path: /e836aaccf195
+    headers:
+      Host: d-fi3.mixerobxod.site
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇫🇮 FI 01 - xiaohe
+  - 🇫🇮 FI 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇫🇮 FI 01 - xiaohe
+  - 🇫🇮 FI 02 - xiaohe
 rules:
 - MATCH,PROXIES
