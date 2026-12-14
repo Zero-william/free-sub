@@ -6,13 +6,16 @@ log-level: info
 proxies:
 - name: 🇸🇨 SC 01 - xiaohe
   type: vless
-  server: 45.145.56.45
+  server: 196.196.148.227
   port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 45.145.56.78
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: firefox
 - name: 🇸🇨 SC 02 - xiaohe
   type: vless
   server: 45.145.56.45
