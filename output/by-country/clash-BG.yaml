@@ -14,30 +14,44 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.22.99.6
+  servername: xmfhlpy.com
 - name: 🇧🇬 BG 02 - xiaohe
-  type: vmess
-  server: 82.22.99.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: p11real3.greewebservices.ir
+  port: 1040
+  uuid: 2787fd1b-9ca6-4f42-ad3a-5f67f8969428
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.22.99.6
+  reality-opts:
+    public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
+  servername: play.googleapis.com
+  client-fingerprint: chrome
 - name: 🇧🇬 BG 03 - xiaohe
-  type: vmess
-  server: 82.22.99.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: p1real5.greewebservices.ir
+  port: 1270
+  uuid: 2787fd1b-9ca6-4f42-ad3a-5f67f8969428
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  reality-opts:
+    public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
+  servername: play.googleapis.com
+  client-fingerprint: chrome
 - name: 🇧🇬 BG 04 - xiaohe
+  type: vless
+  server: p1real4.greewebservices.ir
+  port: 1260
+  uuid: 2787fd1b-9ca6-4f42-ad3a-5f67f8969428
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
+  servername: play.googleapis.com
+  client-fingerprint: chrome
+- name: 🇧🇬 BG 05 - xiaohe
   type: vmess
   server: 82.22.99.6
   port: 11371
@@ -57,6 +71,7 @@ proxy-groups:
   - 🇧🇬 BG 02 - xiaohe
   - 🇧🇬 BG 03 - xiaohe
   - 🇧🇬 BG 04 - xiaohe
+  - 🇧🇬 BG 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -66,5 +81,6 @@ proxy-groups:
   - 🇧🇬 BG 02 - xiaohe
   - 🇧🇬 BG 03 - xiaohe
   - 🇧🇬 BG 04 - xiaohe
+  - 🇧🇬 BG 05 - xiaohe
 rules:
 - MATCH,PROXIES

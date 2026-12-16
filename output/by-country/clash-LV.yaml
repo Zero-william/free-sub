@@ -6,19 +6,19 @@ log-level: info
 proxies:
 - name: 🇱🇻 LV 01 - xiaohe
   type: vmess
-  server: 87.82.206.17
-  port: 1270
+  server: 87.82.206.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.82.206.17
+  servername: ''
 - name: 🇱🇻 LV 02 - xiaohe
   type: vmess
-  server: 87.82.206.15
-  port: 11371
+  server: 87.82.206.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -36,85 +36,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 87.82.206.17
 - name: 🇱🇻 LV 04 - xiaohe
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.15
-- name: 🇱🇻 LV 05 - xiaohe
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 06 - xiaohe
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.15
-- name: 🇱🇻 LV 07 - xiaohe
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.17
-- name: 🇱🇻 LV 08 - xiaohe
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 09 - xiaohe
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.17
-- name: 🇱🇻 LV 10 - xiaohe
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 11 - xiaohe
   type: vmess
   server: 87.82.206.17
   port: 1270
@@ -134,13 +57,6 @@ proxy-groups:
   - 🇱🇻 LV 02 - xiaohe
   - 🇱🇻 LV 03 - xiaohe
   - 🇱🇻 LV 04 - xiaohe
-  - 🇱🇻 LV 05 - xiaohe
-  - 🇱🇻 LV 06 - xiaohe
-  - 🇱🇻 LV 07 - xiaohe
-  - 🇱🇻 LV 08 - xiaohe
-  - 🇱🇻 LV 09 - xiaohe
-  - 🇱🇻 LV 10 - xiaohe
-  - 🇱🇻 LV 11 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -150,12 +66,5 @@ proxy-groups:
   - 🇱🇻 LV 02 - xiaohe
   - 🇱🇻 LV 03 - xiaohe
   - 🇱🇻 LV 04 - xiaohe
-  - 🇱🇻 LV 05 - xiaohe
-  - 🇱🇻 LV 06 - xiaohe
-  - 🇱🇻 LV 07 - xiaohe
-  - 🇱🇻 LV 08 - xiaohe
-  - 🇱🇻 LV 09 - xiaohe
-  - 🇱🇻 LV 10 - xiaohe
-  - 🇱🇻 LV 11 - xiaohe
 rules:
 - MATCH,PROXIES
