@@ -6,13 +6,6 @@ log-level: info
 proxies:
 - name: 🇭🇷 HR 01 - xiaohe
   type: ss
-  server: leviko-hr8386.shopingggg.ir
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇭🇷 HR 02 - xiaohe
-  type: ss
   server: 82.47.142.9
   port: 19999
   cipher: aes-256-gcm
@@ -24,13 +17,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇭🇷 HR 01 - xiaohe
-  - 🇭🇷 HR 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇭🇷 HR 01 - xiaohe
-  - 🇭🇷 HR 02 - xiaohe
 rules:
 - MATCH,PROXIES

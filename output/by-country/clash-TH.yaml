@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇹🇭 TH 02 - xiaohe
   type: vmess
   server: 158.173.247.130
@@ -38,17 +38,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇭 TH 04 - xiaohe
-  type: vmess
-  server: 158.173.247.130
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 05 - xiaohe
   type: vless
   server: aisplay.ais.co.th
   port: 80
@@ -61,19 +50,24 @@ proxies:
     path: /put
     headers:
       Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🇹🇭 TH 06 - xiaohe
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
+- name: 🇹🇭 TH 05 - xiaohe
+  type: vmess
+  server: 158.173.247.130
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ggf
-    headers:
-      Host: dz1wsoabehhmc.cloudfront.net
+  servername: ''
+- name: 🇹🇭 TH 06 - xiaohe
+  type: ss
+  server: 158.173.247.130
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇹🇭 TH 07 - xiaohe
   type: vmess
   server: 158.173.247.130
@@ -86,13 +80,28 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇭 TH 08 - xiaohe
-  type: ss
+  type: vmess
   server: 158.173.247.130
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇹🇭 TH 09 - xiaohe
+  type: vmess
+  server: 158.173.247.130
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇭 TH 10 - xiaohe
   type: vmess
   server: 158.173.247.130
   port: 11371
@@ -117,6 +126,7 @@ proxy-groups:
   - 🇹🇭 TH 07 - xiaohe
   - 🇹🇭 TH 08 - xiaohe
   - 🇹🇭 TH 09 - xiaohe
+  - 🇹🇭 TH 10 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -131,5 +141,6 @@ proxy-groups:
   - 🇹🇭 TH 07 - xiaohe
   - 🇹🇭 TH 08 - xiaohe
   - 🇹🇭 TH 09 - xiaohe
+  - 🇹🇭 TH 10 - xiaohe
 rules:
 - MATCH,PROXIES
