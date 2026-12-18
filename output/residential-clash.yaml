@@ -15,7 +15,7 @@ proxies:
   reality-opts:
     public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: random
 - name: 🇺🇸 美国 (United States) 02 (家宽) - xiaohe
   type: vless
   server: 2.27.243.120
