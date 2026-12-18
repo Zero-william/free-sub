@@ -18,7 +18,7 @@ proxies:
   ws-opts:
     path: /vmess/
     headers:
-      Host: viber.com
+      Host: 3h-kazakhstan1.09vpn.com
 - name: 🇰🇿 KZ 02 - xiaohe
   type: vless
   server: 38.107.234.57
@@ -47,7 +47,7 @@ proxies:
   ws-opts:
     path: /vmess/
     headers:
-      Host: 3h-kazakhstan1.09vpn.com
+      Host: viber.com
 proxy-groups:
 - name: PROXIES
   type: select
