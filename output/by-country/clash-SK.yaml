@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.83.150.6
+  servername: ''
 - name: 🇸🇰 SK 02 - xiaohe
   type: vmess
   server: 178.83.150.8
@@ -47,7 +47,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 178.83.150.6
 - name: 🇸🇰 SK 05 - xiaohe
   type: vmess
   server: 178.83.150.8
