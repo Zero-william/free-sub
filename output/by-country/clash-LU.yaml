@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇱🇺 LU 01 - xiaohe
   type: vmess
-  server: 158.173.198.8
+  server: 158.173.198.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -17,6 +17,17 @@ proxies:
   servername: ''
 - name: 🇱🇺 LU 02 - xiaohe
   type: vmess
+  server: 158.173.198.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇺 LU 03 - xiaohe
+  type: vmess
   server: 158.173.198.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -26,17 +37,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 158.173.198.15
-- name: 🇱🇺 LU 03 - xiaohe
-  type: vmess
-  server: 158.173.198.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
