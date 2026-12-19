@@ -21,7 +21,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 82.22.99.15
 - name: 🇧🇬 BG 03 - xiaohe
   type: vmess
   server: 82.22.99.15
@@ -33,6 +33,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇧🇬 BG 04 - xiaohe
+  type: vmess
+  server: 82.22.99.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -41,6 +52,7 @@ proxy-groups:
   - 🇧🇬 BG 01 - xiaohe
   - 🇧🇬 BG 02 - xiaohe
   - 🇧🇬 BG 03 - xiaohe
+  - 🇧🇬 BG 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -49,5 +61,6 @@ proxy-groups:
   - 🇧🇬 BG 01 - xiaohe
   - 🇧🇬 BG 02 - xiaohe
   - 🇧🇬 BG 03 - xiaohe
+  - 🇧🇬 BG 04 - xiaohe
 rules:
 - MATCH,PROXIES
