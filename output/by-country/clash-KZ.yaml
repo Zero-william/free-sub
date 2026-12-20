@@ -33,7 +33,7 @@ proxies:
   ws-opts:
     path: /vmess/
     headers:
-      Host: viber.com
+      Host: 38.107.234.57
 proxy-groups:
 - name: PROXIES
   type: select
