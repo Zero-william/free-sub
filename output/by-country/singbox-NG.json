@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇷 IR 01 - xiaohe"
+        "🇳🇬 NG 01 - xiaohe",
+        "🇳🇬 NG 02 - xiaohe",
+        "🇳🇬 NG 03 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇷 IR 01 - xiaohe"
+        "🇳🇬 NG 01 - xiaohe",
+        "🇳🇬 NG 02 - xiaohe",
+        "🇳🇬 NG 03 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
