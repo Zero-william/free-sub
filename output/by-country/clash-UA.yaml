@@ -5,12 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇦 UA 01 - xiaohe
-  type: ss
-  server: 178.94.237.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  server: 91.196.163.185
+  port: 443
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: uk1.connectsuite.org
+  network: ws
+  ws-opts:
+    path: /cdn-cgi/ws
+    headers:
+      Host: uk1.connectsuite.org
 - name: 🇺🇦 UA 02 - xiaohe
   type: vmess
   server: 178.94.237.6
@@ -22,31 +29,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇺🇦 UA 03 - xiaohe
-  type: vmess
-  server: 178.94.237.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇺🇦 UA 04 - xiaohe
-  type: ss
-  server: 178.93.231.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇦 UA 05 - xiaohe
-  type: ss
-  server: 194.38.23.137
-  port: 51348
-  cipher: chacha20-ietf-poly1305
-  password: QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -54,9 +36,6 @@ proxy-groups:
   - AUTO
   - 🇺🇦 UA 01 - xiaohe
   - 🇺🇦 UA 02 - xiaohe
-  - 🇺🇦 UA 03 - xiaohe
-  - 🇺🇦 UA 04 - xiaohe
-  - 🇺🇦 UA 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -64,8 +43,5 @@ proxy-groups:
   proxies:
   - 🇺🇦 UA 01 - xiaohe
   - 🇺🇦 UA 02 - xiaohe
-  - 🇺🇦 UA 03 - xiaohe
-  - 🇺🇦 UA 04 - xiaohe
-  - 🇺🇦 UA 05 - xiaohe
 rules:
 - MATCH,PROXIES
