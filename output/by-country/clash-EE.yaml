@@ -5,13 +5,49 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 EE 01 - xiaohe
+  type: vmess
+  server: 158.173.197.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇪🇪 EE 02 - xiaohe
   type: ss
-  server: 158.173.197.9
+  server: 158.173.197.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇪🇪 EE 02 - xiaohe
+- name: 🇪🇪 EE 03 - xiaohe
+  type: ss
+  server: leviko-ee6815.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇪 EE 04 - xiaohe
+  type: vmess
+  server: 158.173.197.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇪🇪 EE 05 - xiaohe
+  type: ss
+  server: 5.253.176.70
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇪 EE 06 - xiaohe
   type: vmess
   server: 158.173.197.15
   port: 11371
@@ -22,17 +58,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇪🇪 EE 03 - xiaohe
-  type: vmess
-  server: 158.173.197.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇪🇪 EE 07 - xiaohe
+  type: ss
+  server: 158.173.197.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -41,6 +73,10 @@ proxy-groups:
   - 🇪🇪 EE 01 - xiaohe
   - 🇪🇪 EE 02 - xiaohe
   - 🇪🇪 EE 03 - xiaohe
+  - 🇪🇪 EE 04 - xiaohe
+  - 🇪🇪 EE 05 - xiaohe
+  - 🇪🇪 EE 06 - xiaohe
+  - 🇪🇪 EE 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -49,5 +85,9 @@ proxy-groups:
   - 🇪🇪 EE 01 - xiaohe
   - 🇪🇪 EE 02 - xiaohe
   - 🇪🇪 EE 03 - xiaohe
+  - 🇪🇪 EE 04 - xiaohe
+  - 🇪🇪 EE 05 - xiaohe
+  - 🇪🇪 EE 06 - xiaohe
+  - 🇪🇪 EE 07 - xiaohe
 rules:
 - MATCH,PROXIES
