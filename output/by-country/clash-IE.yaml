@@ -16,6 +16,13 @@ proxies:
   skip-cert-verify: true
   servername: 149.34.243.244
 - name: 🇮🇪 IE 02 - xiaohe
+  type: ss
+  server: 151.245.149.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇪 IE 03 - xiaohe
   type: vmess
   server: 151.245.149.8
   port: 1270
@@ -26,17 +33,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.245.149.8
-- name: 🇮🇪 IE 03 - xiaohe
-  type: vmess
-  server: 151.245.149.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 - name: 🇮🇪 IE 04 - xiaohe
   type: vmess
   server: 151.245.149.17
@@ -49,34 +45,16 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇮🇪 IE 05 - xiaohe
-  type: ss
-  server: 151.245.149.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇪 IE 06 - xiaohe
   type: vmess
-  server: 151.245.149.17
-  port: 1270
+  server: 151.245.149.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.245.149.17
-- name: 🇮🇪 IE 07 - xiaohe
-  type: vmess
-  server: 151.245.149.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.245.149.17
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -87,8 +65,6 @@ proxy-groups:
   - 🇮🇪 IE 03 - xiaohe
   - 🇮🇪 IE 04 - xiaohe
   - 🇮🇪 IE 05 - xiaohe
-  - 🇮🇪 IE 06 - xiaohe
-  - 🇮🇪 IE 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -99,7 +75,5 @@ proxy-groups:
   - 🇮🇪 IE 03 - xiaohe
   - 🇮🇪 IE 04 - xiaohe
   - 🇮🇪 IE 05 - xiaohe
-  - 🇮🇪 IE 06 - xiaohe
-  - 🇮🇪 IE 07 - xiaohe
 rules:
 - MATCH,PROXIES
