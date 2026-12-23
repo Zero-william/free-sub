@@ -17,6 +17,17 @@ proxies:
   servername: 107.149.35.6
 - name: 🇫🇮 FI 02 - xiaohe
   type: vmess
+  server: 107.149.35.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇮 FI 03 - xiaohe
+  type: vmess
   server: 107.149.35.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -26,47 +37,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇫🇮 FI 03 - xiaohe
-  type: vmess
-  server: 107.149.35.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇫🇮 FI 04 - xiaohe
-  type: vmess
-  server: 107.149.35.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇮 FI 05 - xiaohe
-  type: vless
-  server: 82.24.154.213
-  port: 443
-  uuid: e5d459ef-25e2-41dd-a831-99952c9f5805
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: xHVXc6expS0bsOsNYMin0j4ekHlc0q5OgDomyfS8_3o
-  servername: a3196936.de36.h1clayd.shop
-  client-fingerprint: firefox
-- name: 🇫🇮 FI 06 - xiaohe
   type: ss
   server: 213.176.92.148
   port: 40647
   cipher: aes-256-gcm
   password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
   udp: true
+- name: 🇫🇮 FI 05 - xiaohe
+  type: vmess
+  server: 107.149.35.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -77,7 +65,6 @@ proxy-groups:
   - 🇫🇮 FI 03 - xiaohe
   - 🇫🇮 FI 04 - xiaohe
   - 🇫🇮 FI 05 - xiaohe
-  - 🇫🇮 FI 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -88,6 +75,5 @@ proxy-groups:
   - 🇫🇮 FI 03 - xiaohe
   - 🇫🇮 FI 04 - xiaohe
   - 🇫🇮 FI 05 - xiaohe
-  - 🇫🇮 FI 06 - xiaohe
 rules:
 - MATCH,PROXIES
