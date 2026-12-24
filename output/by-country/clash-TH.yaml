@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: xmfhlpy.com
 - name: 🇹🇭 TH 02 - xiaohe
   type: vmess
   server: 82.110.49.15
@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇹🇭 TH 03 - xiaohe
   type: vmess
   server: 82.110.49.17
@@ -47,7 +47,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇹🇭 TH 05 - xiaohe
   type: vmess
   server: 82.110.49.15
@@ -60,16 +60,18 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇭 TH 06 - xiaohe
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  network: ws
+  ws-opts:
+    path: /hag
+    headers:
+      Host: dqui7e5fwurxg.cloudfront.net
 - name: 🇹🇭 TH 07 - xiaohe
   type: vmess
   server: 82.110.49.17
@@ -80,8 +82,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 82.110.49.17
 - name: 🇹🇭 TH 08 - xiaohe
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ggf
+    headers:
+      Host: dz1wsoabehhmc.cloudfront.net
+- name: 🇹🇭 TH 09 - xiaohe
   type: vmess
   server: 82.110.49.17
   port: 1270
@@ -91,8 +106,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 09 - xiaohe
+  servername: xmfhlpy.com
+- name: 🇹🇭 TH 10 - xiaohe
   type: vmess
   server: 82.110.49.15
   port: 11371
@@ -103,32 +118,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇭 TH 10 - xiaohe
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ggf
-    headers:
-      Host: dz1wsoabehhmc.cloudfront.net
 - name: 🇹🇭 TH 11 - xiaohe
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ggf
-    headers:
-      Host: dz1wsoabehhmc.cloudfront.net
+  servername: xmfhlpy.com
 - name: 🇹🇭 TH 12 - xiaohe
   type: vmess
   server: 82.110.49.17
@@ -141,17 +141,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇭 TH 13 - xiaohe
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇭 TH 14 - xiaohe
   type: vmess
   server: 82.110.49.15
   port: 11371
@@ -180,7 +169,6 @@ proxy-groups:
   - 🇹🇭 TH 11 - xiaohe
   - 🇹🇭 TH 12 - xiaohe
   - 🇹🇭 TH 13 - xiaohe
-  - 🇹🇭 TH 14 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -199,6 +187,5 @@ proxy-groups:
   - 🇹🇭 TH 11 - xiaohe
   - 🇹🇭 TH 12 - xiaohe
   - 🇹🇭 TH 13 - xiaohe
-  - 🇹🇭 TH 14 - xiaohe
 rules:
 - MATCH,PROXIES
