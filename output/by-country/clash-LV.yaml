@@ -6,15 +6,15 @@ log-level: info
 proxies:
 - name: 🇱🇻 LV 01 - xiaohe
   type: vmess
-  server: 87.82.206.8
-  port: 1270
+  server: 87.82.206.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.82.206.8
+  servername: xmfhlpy.com
 - name: 🇱🇻 LV 02 - xiaohe
   type: vmess
   server: 87.82.206.17
@@ -25,31 +25,9 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: xmfhlpy.com
 - name: 🇱🇻 LV 03 - xiaohe
   type: vmess
-  server: 87.82.206.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.6
-- name: 🇱🇻 LV 04 - xiaohe
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇱🇻 LV 05 - xiaohe
-  type: vmess
   server: 87.82.206.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -59,7 +37,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇱🇻 LV 06 - xiaohe
+- name: 🇱🇻 LV 04 - xiaohe
   type: vmess
   server: 87.82.206.17
   port: 1270
@@ -69,8 +47,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇱🇻 LV 07 - xiaohe
+  servername: None
+- name: 🇱🇻 LV 05 - xiaohe
   type: vmess
   server: 87.82.206.6
   port: 11371
@@ -91,8 +69,6 @@ proxy-groups:
   - 🇱🇻 LV 03 - xiaohe
   - 🇱🇻 LV 04 - xiaohe
   - 🇱🇻 LV 05 - xiaohe
-  - 🇱🇻 LV 06 - xiaohe
-  - 🇱🇻 LV 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -103,7 +79,5 @@ proxy-groups:
   - 🇱🇻 LV 03 - xiaohe
   - 🇱🇻 LV 04 - xiaohe
   - 🇱🇻 LV 05 - xiaohe
-  - 🇱🇻 LV 06 - xiaohe
-  - 🇱🇻 LV 07 - xiaohe
 rules:
 - MATCH,PROXIES
