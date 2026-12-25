@@ -17,14 +17,14 @@ proxies:
   servername: None
 - name: 🇵🇹 PT 02 - xiaohe
   type: ss
-  server: 185.222.203.9
+  server: 185.231.233.146
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇵🇹 PT 03 - xiaohe
   type: ss
-  server: 185.231.233.146
+  server: 185.222.203.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
