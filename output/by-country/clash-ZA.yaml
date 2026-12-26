@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇿🇦 ZA 01 - xiaohe
-  type: ss
-  server: 102.37.156.224
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
-  udp: true
-- name: 🇿🇦 ZA 02 - xiaohe
   type: vmess
   server: 217.217.207.6
   port: 11371
@@ -22,6 +15,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇿🇦 ZA 02 - xiaohe
+  type: ss
+  server: 102.37.156.224
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
