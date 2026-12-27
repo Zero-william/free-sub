@@ -39,18 +39,18 @@ proxies:
   servername: ''
 - name: 🇹🇯 TJ 04 - xiaohe
   type: vmess
-  server: 186.241.190.8
-  port: 1270
+  server: 186.241.190.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 186.241.190.8
+  servername: ''
 - name: 🇹🇯 TJ 05 - xiaohe
   type: vmess
-  server: 186.241.190.15
+  server: 186.241.190.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -61,19 +61,8 @@ proxies:
   servername: ''
 - name: 🇹🇯 TJ 06 - xiaohe
   type: vmess
-  server: 186.241.190.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇯 TJ 07 - xiaohe
-  type: vmess
-  server: 186.241.190.6
-  port: 11371
+  server: 186.241.190.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -92,7 +81,6 @@ proxy-groups:
   - 🇹🇯 TJ 04 - xiaohe
   - 🇹🇯 TJ 05 - xiaohe
   - 🇹🇯 TJ 06 - xiaohe
-  - 🇹🇯 TJ 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -104,6 +92,5 @@ proxy-groups:
   - 🇹🇯 TJ 04 - xiaohe
   - 🇹🇯 TJ 05 - xiaohe
   - 🇹🇯 TJ 06 - xiaohe
-  - 🇹🇯 TJ 07 - xiaohe
 rules:
 - MATCH,PROXIES
