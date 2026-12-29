@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇿🇦 ZA 01 - xiaohe
-  type: ss
-  server: 102.133.163.175
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: dnAWs4XC0mC500Nn
-  udp: true
-- name: 🇿🇦 ZA 02 - xiaohe
   type: vmess
   server: 217.217.207.15
   port: 11371
@@ -22,17 +15,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 217.217.207.15
-- name: 🇿🇦 ZA 03 - xiaohe
-  type: vmess
-  server: 217.217.207.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇿🇦 ZA 02 - xiaohe
+  type: ss
+  server: 102.37.156.224
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 217.217.207.17
+- name: 🇿🇦 ZA 03 - xiaohe
+  type: ss
+  server: 4.221.64.204
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: hUkuHKtNk4EGWFfU
+  udp: true
 - name: 🇿🇦 ZA 04 - xiaohe
   type: vmess
   server: 217.217.207.8
@@ -45,12 +41,16 @@ proxies:
   skip-cert-verify: true
   servername: 217.217.207.8
 - name: 🇿🇦 ZA 05 - xiaohe
-  type: ss
-  server: 102.37.156.224
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
+  type: vmess
+  server: 217.217.207.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 217.217.207.17
 proxy-groups:
 - name: PROXIES
   type: select
