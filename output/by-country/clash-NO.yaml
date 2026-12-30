@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇳🇴 NO 01 - xiaohe
   type: vmess
-  server: 84.75.165.24
+  server: 84.75.165.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇳🇴 NO 02 - xiaohe
   type: vmess
   server: 84.75.165.26
@@ -28,15 +28,15 @@ proxies:
   servername: ''
 - name: 🇳🇴 NO 03 - xiaohe
   type: vmess
-  server: 84.75.165.26
-  port: 1270
+  server: 84.75.165.24
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇳🇴 NO 04 - xiaohe
   type: vmess
   server: 82.40.51.15
@@ -47,21 +47,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.40.51.15
+  servername: None
 - name: 🇳🇴 NO 05 - xiaohe
   type: vmess
-  server: 82.40.51.15
-  port: 11371
+  server: 82.40.51.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 82.40.51.17
 - name: 🇳🇴 NO 06 - xiaohe
   type: vmess
-  server: 84.75.165.17
+  server: 84.75.165.26
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -72,7 +72,7 @@ proxies:
   servername: None
 - name: 🇳🇴 NO 07 - xiaohe
   type: vmess
-  server: 84.75.165.6
+  server: 82.40.51.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -80,11 +80,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 84.75.165.6
+  servername: 82.40.51.15
 - name: 🇳🇴 NO 08 - xiaohe
   type: vmess
-  server: 84.75.165.6
-  port: 11371
+  server: 84.75.165.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
