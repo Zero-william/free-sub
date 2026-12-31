@@ -21,7 +21,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 207.210.103.6
+  servername: ''
 - name: 🇨🇱 CL 03 - xiaohe
   type: vmess
   server: 207.210.103.6
@@ -43,7 +43,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 207.210.103.6
 proxy-groups:
 - name: PROXIES
   type: select
