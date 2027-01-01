@@ -37,19 +37,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇮🇳 印度 (India) 04 - xiaohe
-  type: vmess
-  server: 155.117.141.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇮🇳 印度 (India) 05 - xiaohe
+- name: 🇮🇳 印度 (India) 04 - xiaohe
   type: vmess
   server: 155.117.141.6
   port: 11371
@@ -59,7 +48,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
+- name: 🇮🇳 印度 (India) 05 - xiaohe
+  type: vmess
+  server: 155.117.141.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇮🇳 印度 (India) 06 - xiaohe
   type: vmess
   server: 155.117.141.17
@@ -70,7 +70,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: None
 - name: 🇮🇳 印度 (India) 07 - xiaohe
   type: vmess
   server: 155.117.141.8
@@ -84,7 +84,7 @@ proxies:
   servername: None
 - name: 🇮🇳 印度 (India) 08 - xiaohe
   type: vmess
-  server: 155.117.141.15
+  server: 155.117.141.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -92,7 +92,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇳 印度 (India) 09 - xiaohe
   type: vmess
   server: 155.117.141.6
@@ -106,7 +106,7 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇮🇳 印度 (India) 10 - xiaohe
   type: vmess
-  server: 155.117.141.6
+  server: 155.117.141.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -125,7 +125,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇮🇳 印度 (India) 12 - xiaohe
   type: vmess
   server: 155.117.141.17
@@ -136,7 +136,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
