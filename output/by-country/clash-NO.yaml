@@ -28,7 +28,7 @@ proxies:
   servername: ''
 - name: 🇳🇴 NO 03 - xiaohe
   type: vmess
-  server: 84.75.165.6
+  server: 82.40.51.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -39,7 +39,7 @@ proxies:
   servername: None
 - name: 🇳🇴 NO 04 - xiaohe
   type: vmess
-  server: 82.40.51.15
+  server: 84.75.165.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
